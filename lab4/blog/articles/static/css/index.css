@@ -1,0 +1,50 @@
+body {
+    background: #1abc9c; 
+    font-family: Tahoma, Arial, sans-serif; 
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.archive {
+    max-width: 900px; 
+    margin: 0 auto;   
+}
+
+.one-post {
+    background: rgba(255, 255, 255, 0.8); 
+    padding: 20px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+table tr td {
+    padding: 8px;
+    border: 1px solid #ddd;
+}
+
+h2.post-title {
+    font-family: serif; 
+    margin-top: 0;
+}
+
+.article-info {
+    margin-bottom: 10px;
+    color: #666;
+}
+
+img {
+    height: 50px;
+    width: auto;
+}
